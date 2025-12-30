@@ -65,3 +65,7 @@ Q16> What is lifting state up in react?
 a> Lifting State Up is a pattern in react where state is moved to the closest common ancestor of components that need to share the date
 b> Single Source of Truth: By managing the state in the parent component, you ensure that the state is consistent across multiple child components
 c> Simplified State Management: The state logic is centralized, making it easier to maintain and debug
+
+Q17> What is children prop in react?
+-------------------------------------------------------
+The children prop is a special property in react used to pass the content that is nested inside a component

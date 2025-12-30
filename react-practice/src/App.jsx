@@ -11,6 +11,7 @@ import ClassBasedStateExample from './state-in-react/state-in-classBasedComponet
 import FunctionBasedStateExample from './state-in-react/state-in-functionalComponent'
 import PropsExample from './props'
 import LiftingStateUpExample from './lifting-state-up-example'
+import Container from './children-props'
 
 function App() {
   const [count, setCount] = useState(0);
@@ -30,7 +31,10 @@ function App() {
     {/* <FunctionBasedStateExample/> */}
     {/* <PropsExample name='John'/> */}
     {/* <PropsExample name='Doe'/> */}
-    <LiftingStateUpExample count={count} onIncrement={handleIncrement}/>
+    {/* <LiftingStateUpExample count={count} onIncrement={handleIncrement}/> */}
+    <Container>
+      <p>props.children example</p>
+    </Container>
     </>
   )
 }
