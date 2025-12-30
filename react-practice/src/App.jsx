@@ -7,6 +7,8 @@ import FunctionalComponent from './function-component'
 import JsxExample from './jsx-example'
 import ExportImportExample from './export-import-example'
 import Header from './nested-component'
+import ClassBasedStateExample from './state-in-react/state-in-classBasedComponet'
+import FunctionBasedStateExample from './state-in-react/state-in-functionalComponent'
 
 function App() {
   return (
@@ -15,7 +17,9 @@ function App() {
     {/* <FunctionalComponent/> */}
     {/* <JsxExample/> */}
     {/* <ExportImportExample/> */}
-    <Header/>
+    {/* <Header/> */}
+    <ClassBasedStateExample/>
+    <FunctionBasedStateExample/>
     </>
   )
 }

@@ -28,3 +28,7 @@ without using createElement() or appendChild()
 Q8> How to export and import component
 ----------------------------------------------------
 We can export component using export default or named exports and import using import
+
+Q10> What is state in react?
+---------------------------------------------
+In React, state is an object that represents the part of the app that can change. Each component can have it's own state whcih can be managed within the component and used to render the UI. When the state changes, react re-render the component to refect the new state
