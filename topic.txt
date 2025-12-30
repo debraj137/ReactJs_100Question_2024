@@ -40,3 +40,8 @@ The setState method can accept a callback function as second argument, which is 
 Q13> Why you should not update state directly, explain with example?
 ------------------------------------------------------------------------------
 Updating state directly doesn't trigger a re-render of the component, leading to inconsistencies in the UI. Instead always use setState in class based component or useState hook in functional based component
+
+Q14> What are props in react?
+----------------------------------------------
+Props are used to pass data and event handlers to child components. Props ensure a one-way date flow, from parent to child.
+Props can't be modified by the child component that receive them.

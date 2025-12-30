@@ -9,6 +9,7 @@ import ExportImportExample from './export-import-example'
 import Header from './nested-component'
 import ClassBasedStateExample from './state-in-react/state-in-classBasedComponet'
 import FunctionBasedStateExample from './state-in-react/state-in-functionalComponent'
+import PropsExample from './props'
 
 function App() {
   return (
@@ -18,8 +19,10 @@ function App() {
     {/* <JsxExample/> */}
     {/* <ExportImportExample/> */}
     {/* <Header/> */}
-    <ClassBasedStateExample/>
-    <FunctionBasedStateExample/>
+    {/* <ClassBasedStateExample/> */}
+    {/* <FunctionBasedStateExample/> */}
+    <PropsExample name='John'/>
+    <PropsExample name='Doe'/>
     </>
   )
 }
