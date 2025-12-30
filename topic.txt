@@ -1,0 +1,3 @@
+Q1> What is react js
+-----------------------------------
+ReactJs is an open source javascript library developed for building user interface, particularly for single page applications
