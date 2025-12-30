@@ -81,3 +81,11 @@ We can use inline style, css stylesheets, or css in Js library styled component 
 Q21> How can you conditionally render component in react?
 -----------------------------------------------------------------
 We can use Javascript conditional operators (like if else, &&, ? :) to conditionally render components
+
+Q22> How to render list of data in react?
+----------------------------------------------------
+We can use map function to iterate over an array and render each item
+
+Q23> What is key prop?
+-----------------------------------------
+key prop is a unique identifier for each element in a list, used by react to identify which item have changed, are added or removed
