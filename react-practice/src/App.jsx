@@ -6,6 +6,7 @@ import ClassBasedComponent from './class-based-component'
 import FunctionalComponent from './function-component'
 import JsxExample from './jsx-example'
 import ExportImportExample from './export-import-example'
+import Header from './nested-component'
 
 function App() {
   return (
@@ -13,7 +14,8 @@ function App() {
     {/* <h1><ClassBasedComponent/></h1> */}
     {/* <FunctionalComponent/> */}
     {/* <JsxExample/> */}
-    <ExportImportExample/>
+    {/* <ExportImportExample/> */}
+    <Header/>
     </>
   )
 }
