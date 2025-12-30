@@ -45,3 +45,17 @@ Q14> What are props in react?
 ----------------------------------------------
 Props are used to pass data and event handlers to child components. Props ensure a one-way date flow, from parent to child.
 Props can't be modified by the child component that receive them.
+
+Q15> What is difference between state and props?
+---------------------------------------------------------
+State 
+------------------------
+1> State is a built-in object used to store data that may change over the lifecycle of a component. It is mananged within the component itself
+2> State is mutable. It can be updated using the setState method in class component and useState hook in functional component
+3> State is local to the component and cannot be accessed or modified by child component
+
+Props
+----------------------------------
+1> Props(short for properties) are used to pass data from parent to child component. They are read only and immutable within the child component
+2> Props are immutable. Once passed to a child component, they cannot be modified by the child
+3> Props are passed from a parent component to child component and can be accessed by the child 
