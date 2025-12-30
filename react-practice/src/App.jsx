@@ -12,6 +12,7 @@ import FunctionBasedStateExample from './state-in-react/state-in-functionalCompo
 import PropsExample from './props'
 import LiftingStateUpExample from './lifting-state-up-example'
 import Container from './children-props'
+import Greeting from './defaulProps'
 
 function App() {
   const [count, setCount] = useState(0);
@@ -32,9 +33,11 @@ function App() {
     {/* <PropsExample name='John'/> */}
     {/* <PropsExample name='Doe'/> */}
     {/* <LiftingStateUpExample count={count} onIncrement={handleIncrement}/> */}
-    <Container>
+    {/* <Container>
       <p>props.children example</p>
-    </Container>
+    </Container> */}
+    <Greeting/>
+    <Greeting name='Rahul'/>
     </>
   )
 }
