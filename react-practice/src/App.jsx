@@ -15,6 +15,7 @@ import Container from './children-props'
 import Greeting from './defaulProps'
 import StyledComponent from './styled-component'
 import ConditionallyRenderedComponent from './conditionallyRenderComponent'
+import NumberList from './renderListOfData'
 
 function App() {
   const [count, setCount] = useState(0);
@@ -41,7 +42,8 @@ function App() {
     {/* <Greeting/> */}
     {/* <Greeting name='Rahul'/> */}
     {/* <StyledComponent/> */}
-    <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/>
+    {/* <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/> */}
+    <NumberList numbers={[1,2,3,4,5]}/>
     </>
   )
 }
