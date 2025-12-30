@@ -6,6 +6,9 @@ class ClassBasedStateExample extends Component {
     }
 
     handleClick = ()=>{
+        //incorrect way
+        // this.state.count=this.state.count+1;
+
         this.setState({count: this.state.count+1},
             ()=>{
                 console.log("State updated: ",this.state.count)
