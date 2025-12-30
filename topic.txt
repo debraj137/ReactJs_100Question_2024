@@ -77,3 +77,7 @@ Fragments allow you to group multiple elements without adding extra nodes to the
 Q20> How to use styling in ReactJs
 -----------------------------------------------
 We can use inline style, css stylesheets, or css in Js library styled component like tailwind css, material ui etc etc
+
+Q21> How can you conditionally render component in react?
+-----------------------------------------------------------------
+We can use Javascript conditional operators (like if else, &&, ? :) to conditionally render components

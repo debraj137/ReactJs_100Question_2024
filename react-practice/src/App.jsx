@@ -14,6 +14,7 @@ import LiftingStateUpExample from './lifting-state-up-example'
 import Container from './children-props'
 import Greeting from './defaulProps'
 import StyledComponent from './styled-component'
+import ConditionallyRenderedComponent from './conditionallyRenderComponent'
 
 function App() {
   const [count, setCount] = useState(0);
@@ -39,7 +40,8 @@ function App() {
     </Container> */}
     {/* <Greeting/> */}
     {/* <Greeting name='Rahul'/> */}
-    <StyledComponent/>
+    {/* <StyledComponent/> */}
+    <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/>
     </>
   )
 }
