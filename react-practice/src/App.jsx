@@ -13,6 +13,7 @@ import PropsExample from './props'
 import LiftingStateUpExample from './lifting-state-up-example'
 import Container from './children-props'
 import Greeting from './defaulProps'
+import StyledComponent from './styled-component'
 
 function App() {
   const [count, setCount] = useState(0);
@@ -36,8 +37,9 @@ function App() {
     {/* <Container>
       <p>props.children example</p>
     </Container> */}
-    <Greeting/>
-    <Greeting name='Rahul'/>
+    {/* <Greeting/> */}
+    {/* <Greeting name='Rahul'/> */}
+    <StyledComponent/>
     </>
   )
 }
