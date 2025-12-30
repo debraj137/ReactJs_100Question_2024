@@ -69,3 +69,7 @@ c> Simplified State Management: The state logic is centralized, making it easier
 Q17> What is children prop in react?
 -------------------------------------------------------
 The children prop is a special property in react used to pass the content that is nested inside a component
+
+Q18> What are fragments in react and its advantages?
+----------------------------------------------------------------
+Fragments allow you to group multiple elements without adding extra nodes to the DOM
