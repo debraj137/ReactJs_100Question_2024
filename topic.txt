@@ -24,3 +24,7 @@ Q7> What is JSX
 -------------------------------------------
 JSX stands for Javascript XML. It allow us to write HTML elements inside Javascript and place them in the DOM
 without using createElement() or appendChild()
+
+Q8> How to export and import component
+----------------------------------------------------
+We can export component using export default or named exports and import using import

@@ -5,13 +5,15 @@ import './App.css'
 import ClassBasedComponent from './class-based-component'
 import FunctionalComponent from './function-component'
 import JsxExample from './jsx-example'
+import ExportImportExample from './export-import-example'
 
 function App() {
   return (
     <>
     {/* <h1><ClassBasedComponent/></h1> */}
     {/* <FunctionalComponent/> */}
-    <JsxExample/>
+    {/* <JsxExample/> */}
+    <ExportImportExample/>
     </>
   )
 }
