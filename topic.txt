@@ -19,3 +19,8 @@ fo the actual DOM structure in memory, called the virtual DOM and uses it to opt
 Q4> What are components in react
 -----------------------------------------------------------------
 Components are building block of react application. They are reusable pieces of UI that can be nested, managed and handled indepently. They are of 2 types Class-based Component and Functional Component
+
+Q7> What is JSX
+-------------------------------------------
+JSX stands for Javascript XML. It allow us to write HTML elements inside Javascript and place them in the DOM
+without using createElement() or appendChild()

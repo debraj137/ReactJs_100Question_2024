@@ -4,12 +4,14 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import ClassBasedComponent from './class-based-component'
 import FunctionalComponent from './function-component'
+import JsxExample from './jsx-example'
 
 function App() {
   return (
     <>
     {/* <h1><ClassBasedComponent/></h1> */}
-    <FunctionalComponent/>
+    {/* <FunctionalComponent/> */}
+    <JsxExample/>
     </>
   )
 }
