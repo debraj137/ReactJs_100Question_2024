@@ -10,8 +10,15 @@ import Header from './nested-component'
 import ClassBasedStateExample from './state-in-react/state-in-classBasedComponet'
 import FunctionBasedStateExample from './state-in-react/state-in-functionalComponent'
 import PropsExample from './props'
+import LiftingStateUpExample from './lifting-state-up-example'
 
 function App() {
+  const [count, setCount] = useState(0);
+
+  const handleIncrement= ()=>{
+    setCount(count+1);
+  }
+
   return (
     <>
     {/* <h1><ClassBasedComponent/></h1> */}
@@ -21,8 +28,9 @@ function App() {
     {/* <Header/> */}
     {/* <ClassBasedStateExample/> */}
     {/* <FunctionBasedStateExample/> */}
-    <PropsExample name='John'/>
-    <PropsExample name='Doe'/>
+    {/* <PropsExample name='John'/> */}
+    {/* <PropsExample name='Doe'/> */}
+    <LiftingStateUpExample count={count} onIncrement={handleIncrement}/>
     </>
   )
 }

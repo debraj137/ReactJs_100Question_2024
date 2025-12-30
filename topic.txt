@@ -59,3 +59,9 @@ Props
 1> Props(short for properties) are used to pass data from parent to child component. They are read only and immutable within the child component
 2> Props are immutable. Once passed to a child component, they cannot be modified by the child
 3> Props are passed from a parent component to child component and can be accessed by the child 
+
+Q16> What is lifting state up in react?
+--------------------------------------------------
+a> Lifting State Up is a pattern in react where state is moved to the closest common ancestor of components that need to share the date
+b> Single Source of Truth: By managing the state in the parent component, you ensure that the state is consistent across multiple child components
+c> Simplified State Management: The state logic is centralized, making it easier to maintain and debug
