@@ -16,6 +16,8 @@ import Greeting from './defaulProps'
 import StyledComponent from './styled-component'
 import ConditionallyRenderedComponent from './conditionallyRenderComponent'
 import NumberList from './renderListOfData'
+import HandleButtonExample from './handle-button'
+// import handleButtonExample from './handle-button'
 
 function App() {
   const [count, setCount] = useState(0);
@@ -43,7 +45,8 @@ function App() {
     {/* <Greeting name='Rahul'/> */}
     {/* <StyledComponent/> */}
     {/* <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/> */}
-    <NumberList numbers={[1,2,3,4,5]}/>
+    {/* <NumberList numbers={[1,2,3,4,5]}/> */}
+    <HandleButtonExample/>
     </>
   )
 }
