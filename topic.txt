@@ -115,3 +115,7 @@ e> useRef- Accesses DOM elements or stores mutable values
 f> useCallback- Performance improvement usecase
 g> useMemo- Performance improvement usecase
 
+Q30> What is useEffect hook and how to manage side effects?
+--------------------------------------------------------------------
+useEffect is a hook that manages side effect like data fetching, subscriptions or manually change the DOM
+
