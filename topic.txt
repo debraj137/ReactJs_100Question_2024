@@ -122,3 +122,8 @@ useEffect is a hook that manages side effect like data fetching, subscriptions o
 Q33> What is prop drilling and how to avoiad it
 ------------------------------------------------------
 Prop drilling occurs when you pass data through many layers of components. It can be avoided using the Context API or state management libraries like Redux
+
+
+Q37> What are the advantages of using Context API over prop drilling?
+---------------------------------------------------------------------------
+Context API reduces the need of prop drilling, making the code more readable and maintainable. It allows for easy sharing of state and function across the component tree without passing props through every level.
