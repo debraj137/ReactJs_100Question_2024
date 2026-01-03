@@ -27,6 +27,8 @@ import PropDrillingExample from './propDrilling'
 import CompA from './propDrilling'
 import MyProvider from './contextAPI'
 import ConsumeContextExample from './useContext'
+import UpdateContextExample, { MyUpdateProvider } from './updateContext'
+import MultipleContextExample, { MyProviderForMultipleContext } from './multipleContext'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -67,9 +69,17 @@ function App() {
     {/* <MyProvider>
       <div>Child Component</div>
     </MyProvider> */}
-    <MyProvider>
+    {/* <MyProvider>
       <ConsumeContextExample/>
-    </MyProvider>
+    </MyProvider> */}
+
+    {/* <MyUpdateProvider>
+      <UpdateContextExample/>
+    </MyUpdateProvider> */}
+
+    <MyProviderForMultipleContext>
+      <MultipleContextExample/>
+    </MyProviderForMultipleContext>
     
     </>
   )
