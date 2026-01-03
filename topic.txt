@@ -98,3 +98,10 @@ Q26> How to handle inputs in react?
 -------------------------------------------------
 We can use controlled components where form data is controlled by component's state
 
+Q27> Explain lifecycle methods in react
+----------------------------------------------------
+Lifecycle methods in react are special methods that get called at different stage of component's lifecycle
+a> Mounting - When a component is being inserted into the DOM
+b> Updating - When a component's props and state changes
+c> Unmounting - When a component is being removed from the DOM
+

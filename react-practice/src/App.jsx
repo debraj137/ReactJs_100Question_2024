@@ -49,7 +49,8 @@ function App() {
     {/* <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/> */}
     {/* <NumberList numbers={[1,2,3,4,5]}/> */}
     {/* <HandleButtonExample/> */}
-    <HandleInput/>
+    {/* <HandleInput/> */}
+    <LifeCycleMethod/>
     </>
   )
 }
