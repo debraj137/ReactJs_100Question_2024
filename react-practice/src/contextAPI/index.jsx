@@ -1,6 +1,6 @@
 import { createContext } from "react";
 //create a context
-const MyContext = createContext();
+export const MyContext = createContext();
 //Provider Component
 function MyProvider({children}){
     const value = 'Hello World!!!';

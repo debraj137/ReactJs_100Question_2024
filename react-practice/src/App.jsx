@@ -26,6 +26,7 @@ import LoadingStateExample from './loadingStateExample'
 import PropDrillingExample from './propDrilling'
 import CompA from './propDrilling'
 import MyProvider from './contextAPI'
+import ConsumeContextExample from './useContext'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -63,9 +64,13 @@ function App() {
     {/* <DataFetchingExample/> */}
     {/* <LoadingStateExample/> */}
     {/* <CompA/> */}
-    <MyProvider>
+    {/* <MyProvider>
       <div>Child Component</div>
+    </MyProvider> */}
+    <MyProvider>
+      <ConsumeContextExample/>
     </MyProvider>
+    
     </>
   )
 }
