@@ -23,6 +23,8 @@ import UseStateExample from './useState'
 import UseEffectExample from './useEffect'
 import DataFetchingExample from './dataFetchingExample'
 import LoadingStateExample from './loadingStateExample'
+import PropDrillingExample from './propDrilling'
+import CompA from './propDrilling'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -58,7 +60,9 @@ function App() {
     {/* <UseStateExample/> */}
     {/* <UseEffectExample/> */}
     {/* <DataFetchingExample/> */}
-    <LoadingStateExample/>
+    {/* <LoadingStateExample/> */}
+    <CompA/>
+    <h3>gg</h3>
     </>
   )
 }

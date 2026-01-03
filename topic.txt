@@ -119,3 +119,6 @@ Q30> What is useEffect hook and how to manage side effects?
 --------------------------------------------------------------------
 useEffect is a hook that manages side effect like data fetching, subscriptions or manually change the DOM
 
+Q33> What is prop drilling and how to avoiad it
+------------------------------------------------------
+Prop drilling occurs when you pass data through many layers of components. It can be avoided using the Context API or state management libraries like Redux
