@@ -93,3 +93,7 @@ key prop is a unique identifier for each element in a list, used by react to ide
 Q24> Why indexes for keys are not recommended?
 ------------------------------------------------------------
 Using indexes as keys can lead to performance issues and unexpected behaviour when list items are reordered or removed. Keys should be unique and stable
+
+Q26> How to handle inputs in react?
+-------------------------------------------------
+We can use controlled components where form data is controlled by component's state
