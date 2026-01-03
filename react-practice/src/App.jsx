@@ -21,6 +21,7 @@ import HandleInput from './handle-input'
 import LifeCycleMethod from './lifeCycleMethod'
 import UseStateExample from './useState'
 import UseEffectExample from './useEffect'
+import DataFetchingExample from './dataFetchingExample'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -54,7 +55,8 @@ function App() {
     {/* <HandleInput/> */}
     {/* <LifeCycleMethod/> */}
     {/* <UseStateExample/> */}
-    <UseEffectExample/>
+    {/* <UseEffectExample/> */}
+    <DataFetchingExample/>
     </>
   )
 }
