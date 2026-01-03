@@ -18,6 +18,7 @@ import ConditionallyRenderedComponent from './conditionallyRenderComponent'
 import NumberList from './renderListOfData'
 import HandleButtonExample from './handle-button'
 import HandleInput from './handle-input'
+import LifeCycleMethod from './lifeCycleMethod'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -48,7 +49,8 @@ function App() {
     {/* <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/> */}
     {/* <NumberList numbers={[1,2,3,4,5]}/> */}
     {/* <HandleButtonExample/> */}
-    <HandleInput/>
+    {/* <HandleInput/> */}
+    <LifeCycleMethod/>
     </>
   )
 }
