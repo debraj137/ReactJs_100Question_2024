@@ -105,3 +105,13 @@ a> Mounting - When a component is being inserted into the DOM
 b> Updating - When a component's props and state changes
 c> Unmounting - When a component is being removed from the DOM
 
+Q28> What are the popular hooks in react and explain it's usage?
+-----------------------------------------------------------------------
+a> useState- Manages states in functional component
+b> useEffect- Manages side effect in functional components
+c> useContext- Consume contexts in functional components
+d> useReducer- Manages states with a reducer function. For more complex state management
+e> useRef- Accesses DOM elements or stores mutable values
+f> useCallback- Performance improvement usecase
+g> useMemo- Performance improvement usecase
+
