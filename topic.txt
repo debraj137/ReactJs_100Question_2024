@@ -127,3 +127,7 @@ Prop drilling occurs when you pass data through many layers of components. It ca
 Q37> What are the advantages of using Context API over prop drilling?
 ---------------------------------------------------------------------------
 Context API reduces the need of prop drilling, making the code more readable and maintainable. It allows for easy sharing of state and function across the component tree without passing props through every level.
+
+Q38> What is useReducer hook, and when should you use it?
+-----------------------------------------------------------------------
+useReducer hook is used for state management in react. it is suitable for handling more complex state logic compared to used state 

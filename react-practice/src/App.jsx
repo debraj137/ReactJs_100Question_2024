@@ -29,6 +29,7 @@ import MyProvider from './contextAPI'
 import ConsumeContextExample from './useContext'
 import UpdateContextExample, { MyUpdateProvider } from './updateContext'
 import MultipleContextExample, { MyProviderForMultipleContext } from './multipleContext'
+import UseReducerExample from './useReducer'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -77,9 +78,10 @@ function App() {
       <UpdateContextExample/>
     </MyUpdateProvider> */}
 
-    <MyProviderForMultipleContext>
+    {/* <MyProviderForMultipleContext>
       <MultipleContextExample/>
-    </MyProviderForMultipleContext>
+    </MyProviderForMultipleContext> */}
+    <UseReducerExample/>
     
     </>
   )
