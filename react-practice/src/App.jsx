@@ -30,6 +30,7 @@ import ConsumeContextExample from './useContext'
 import UpdateContextExample, { MyUpdateProvider } from './updateContext'
 import MultipleContextExample, { MyProviderForMultipleContext } from './multipleContext'
 import UseReducerExample from './useReducer'
+import UseReducerWithComplexStateObj from './useReducerWithComplexStateObject'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -81,7 +82,8 @@ function App() {
     {/* <MyProviderForMultipleContext>
       <MultipleContextExample/>
     </MyProviderForMultipleContext> */}
-    <UseReducerExample/>
+    {/* <UseReducerExample/> */}
+    <UseReducerWithComplexStateObj/>
     
     </>
   )
