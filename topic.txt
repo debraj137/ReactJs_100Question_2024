@@ -131,3 +131,7 @@ Context API reduces the need of prop drilling, making the code more readable and
 Q38> What is useReducer hook, and when should you use it?
 -----------------------------------------------------------------------
 useReducer hook is used for state management in react. it is suitable for handling more complex state logic compared to used state 
+
+Q42> What is useRef hook?
+------------------------------------------
+useRef hook is used to access and interact with DOM elements directly and to persist mutable values across render without causing re-renders

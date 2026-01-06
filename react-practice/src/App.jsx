@@ -32,6 +32,7 @@ import MultipleContextExample, { MyProviderForMultipleContext } from './multiple
 import UseReducerExample from './useReducer'
 import UseReducerWithComplexStateObj from './useReducerWithComplexStateObject'
 import UseReducerWithAdditionalArgumentExample from './useReducerWithAdditionalArgument'
+import UseRefExample from './useRefHook'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -85,7 +86,8 @@ function App() {
     </MyProviderForMultipleContext> */}
     {/* <UseReducerExample/> */}
     {/* <UseReducerWithComplexStateObj/> */}
-    <UseReducerWithAdditionalArgumentExample/>
+    {/* <UseReducerWithAdditionalArgumentExample/> */}
+    <UseRefExample/>
     
     </>
   )
