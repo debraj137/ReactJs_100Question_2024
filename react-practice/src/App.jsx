@@ -33,6 +33,7 @@ import UseReducerExample from './useReducer'
 import UseReducerWithComplexStateObj from './useReducerWithComplexStateObject'
 import UseReducerWithAdditionalArgumentExample from './useReducerWithAdditionalArgument'
 import UseRefExample from './useRefHook'
+import UseRefStoreMutableValues from './useRefStoreMutableValues'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -87,8 +88,8 @@ function App() {
     {/* <UseReducerExample/> */}
     {/* <UseReducerWithComplexStateObj/> */}
     {/* <UseReducerWithAdditionalArgumentExample/> */}
-    <UseRefExample/>
-    
+    {/* <UseRefExample/> */}
+    <UseRefStoreMutableValues/>
     </>
   )
 }

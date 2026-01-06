@@ -135,3 +135,7 @@ useReducer hook is used for state management in react. it is suitable for handli
 Q42> What is useRef hook?
 ------------------------------------------
 useRef hook is used to access and interact with DOM elements directly and to persist mutable values across render without causing re-renders
+
+Q43> How can useRef be used to store mutable values?
+-----------------------------------------------------------------
+useRef can store any mutable values and changes to the ref do not cause re-renders
