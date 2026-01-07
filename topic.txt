@@ -187,3 +187,5 @@ Routes component is used to define a set of routes, where only the first matchin
         <Route path="/users" element={<Users />} />
         <Route path="/users/:id" element={<UserDetails />} />
       </Routes>
+
+Q56> How to handle nested routes in React Router DOM?      

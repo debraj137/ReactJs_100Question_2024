@@ -44,6 +44,9 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Navigation from './routing/components/navigation'
 import Users from './pages/users'
 import UserDetails from './pages/UserDetails'
+import Dashboard from './pages/Dashboard'
+import Profile from './pages/Profile'
+import Settings from './pages/Settings'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -103,11 +106,18 @@ function App() {
       {/* <WindowResizeCustomHookExample/> */}
       {/* <BrowserRouter> */}
       <Navigation />
-      <Routes>
+      {/* <Routes>
         <Route path='/home' element={<Home />} />
         <Route path='/login' element={<Login />} />
         <Route path="/users" element={<Users />} />
         <Route path="/users/:id" element={<UserDetails />} />
+      </Routes> */}
+
+      <Routes>
+        <Route path="/dashboard" element={<Dashboard />}>
+          <Route path="profile" element={<Profile />} />
+          <Route path="settings" element={<Settings />} />
+        </Route>
       </Routes>
       {/* </BrowserRouter> */}
 
