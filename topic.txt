@@ -154,3 +154,7 @@ Custom Hooks in React are Javascript functions that allow you to reuse stateful 
 a> Code Reusability- Custom hooks allow you to reuse stateful logic without duplicating code.
 b> Seperation of Concerns- They help seperate the logic from the component's structure, making the code more modular and easier to maintain.
 c> Cleaner Code- By moving common logics in custom hooks, components become cleaner and more focused on their core responsibilities.
+
+Q49> What is React Router DOM and why it is used?
+---------------------------------------------------------------
+React Router DOM is a routing library built on top of React Router. It enables dynamic routing in web applications, allowing you to define routes and navigate between different components without reloading the page.
