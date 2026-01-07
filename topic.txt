@@ -147,3 +147,10 @@ forwardRef is a function that allows you to pass refs through components to acce
 Q45> How to manage forms in react?
 ---------------------------------------------------
 Forms in react can be managed using controlled components where form data is handled by component's state
+
+Q46> What are Custom Hooks and why do we need them?
+-------------------------------------------------------------
+Custom Hooks in React are Javascript functions that allow you to reuse stateful logic across multiple components. They enable you to extract and share common logic without repeating codes, promoting code reusability and seperation of concerns.
+a> Code Reusability- Custom hooks allow you to reuse stateful logic without duplicating code.
+b> Seperation of Concerns- They help seperate the logic from the component's structure, making the code more modular and easier to maintain.
+c> Cleaner Code- By moving common logics in custom hooks, components become cleaner and more focused on their core responsibilities.
