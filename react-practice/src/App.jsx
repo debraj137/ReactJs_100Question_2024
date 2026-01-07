@@ -40,73 +40,77 @@ import WindowResizeCustomHookExample from './customHooks/components/useWindowRes
 import Home from './routing/components/home'
 import Login from './routing/components/login'
 // import handleButtonExample from './handle-button'
-import {BrowserRouter, Routes, Route} from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Navigation from './routing/components/navigation'
+import Users from './pages/users'
+import UserDetails from './pages/UserDetails'
 function App() {
   const [count, setCount] = useState(0);
 
-  const handleIncrement= ()=>{
-    setCount(count+1);
+  const handleIncrement = () => {
+    setCount(count + 1);
   }
 
   return (
     <>
-    {/* <h1><ClassBasedComponent/></h1> */}
-    {/* <FunctionalComponent/> */}
-    {/* <JsxExample/> */}
-    {/* <ExportImportExample/> */}
-    {/* <Header/> */}
-    {/* <ClassBasedStateExample/> */}
-    {/* <FunctionBasedStateExample/> */}
-    {/* <PropsExample name='John'/> */}
-    {/* <PropsExample name='Doe'/> */}
-    {/* <LiftingStateUpExample count={count} onIncrement={handleIncrement}/> */}
-    {/* <Container>
+      {/* <h1><ClassBasedComponent/></h1> */}
+      {/* <FunctionalComponent/> */}
+      {/* <JsxExample/> */}
+      {/* <ExportImportExample/> */}
+      {/* <Header/> */}
+      {/* <ClassBasedStateExample/> */}
+      {/* <FunctionBasedStateExample/> */}
+      {/* <PropsExample name='John'/> */}
+      {/* <PropsExample name='Doe'/> */}
+      {/* <LiftingStateUpExample count={count} onIncrement={handleIncrement}/> */}
+      {/* <Container>
       <p>props.children example</p>
     </Container> */}
-    {/* <Greeting/> */}
-    {/* <Greeting name='Rahul'/> */}
-    {/* <StyledComponent/> */}
-    {/* <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/> */}
-    {/* <NumberList numbers={[1,2,3,4,5]}/> */}
-    {/* <HandleButtonExample/> */}
-    {/* <HandleInput/> */}
-    {/* <LifeCycleMethod/> */}
-    {/* <UseStateExample/> */}
-    {/* <UseEffectExample/> */}
-    {/* <DataFetchingExample/> */}
-    {/* <LoadingStateExample/> */}
-    {/* <CompA/> */}
-    {/* <MyProvider>
+      {/* <Greeting/> */}
+      {/* <Greeting name='Rahul'/> */}
+      {/* <StyledComponent/> */}
+      {/* <ConditionallyRenderedComponent isLoggedIn={true} flag={false}/> */}
+      {/* <NumberList numbers={[1,2,3,4,5]}/> */}
+      {/* <HandleButtonExample/> */}
+      {/* <HandleInput/> */}
+      {/* <LifeCycleMethod/> */}
+      {/* <UseStateExample/> */}
+      {/* <UseEffectExample/> */}
+      {/* <DataFetchingExample/> */}
+      {/* <LoadingStateExample/> */}
+      {/* <CompA/> */}
+      {/* <MyProvider>
       <div>Child Component</div>
     </MyProvider> */}
-    {/* <MyProvider>
+      {/* <MyProvider>
       <ConsumeContextExample/>
     </MyProvider> */}
 
-    {/* <MyUpdateProvider>
+      {/* <MyUpdateProvider>
       <UpdateContextExample/>
     </MyUpdateProvider> */}
 
-    {/* <MyProviderForMultipleContext>
+      {/* <MyProviderForMultipleContext>
       <MultipleContextExample/>
     </MyProviderForMultipleContext> */}
-    {/* <UseReducerExample/> */}
-    {/* <UseReducerWithComplexStateObj/> */}
-    {/* <UseReducerWithAdditionalArgumentExample/> */}
-    {/* <UseRefExample/> */}
-    {/* <UseRefStoreMutableValues/> */}
-    {/* <ManageFormExample/> */}
-    {/* <UseFetchCustomHookExample/> */}
-    {/* <WindowResizeCustomHookExample/> */}
-    {/* <BrowserRouter> */}
-    <Navigation/>
+      {/* <UseReducerExample/> */}
+      {/* <UseReducerWithComplexStateObj/> */}
+      {/* <UseReducerWithAdditionalArgumentExample/> */}
+      {/* <UseRefExample/> */}
+      {/* <UseRefStoreMutableValues/> */}
+      {/* <ManageFormExample/> */}
+      {/* <UseFetchCustomHookExample/> */}
+      {/* <WindowResizeCustomHookExample/> */}
+      {/* <BrowserRouter> */}
+      <Navigation />
       <Routes>
-        <Route path='/home' element ={<Home/>}/>
-        <Route path='/login' element ={<Login/>}/>
+        <Route path='/home' element={<Home />} />
+        <Route path='/login' element={<Login />} />
+        <Route path="/users" element={<Users />} />
+        <Route path="/users/:id" element={<UserDetails />} />
       </Routes>
-    {/* </BrowserRouter> */}
-    
+      {/* </BrowserRouter> */}
+
     </>
   )
 }
