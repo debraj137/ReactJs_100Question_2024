@@ -37,8 +37,10 @@ import UseRefStoreMutableValues from './useRefStoreMutableValues'
 import ManageFormExample from './manageForm'
 import UseFetchCustomHookExample from './customHooks/components/useFetchExample'
 import WindowResizeCustomHookExample from './customHooks/components/useWindowResizeCustomHookExample'
+import Home from './routing/components/home'
+import Login from './routing/components/login'
 // import handleButtonExample from './handle-button'
-
+import {BrowserRouter, Routes, Route} from 'react-router-dom'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -95,7 +97,13 @@ function App() {
     {/* <UseRefStoreMutableValues/> */}
     {/* <ManageFormExample/> */}
     {/* <UseFetchCustomHookExample/> */}
-    <WindowResizeCustomHookExample/>
+    {/* <WindowResizeCustomHookExample/> */}
+    <BrowserRouter>
+      <Routes>
+        <Route path='/home' element ={<Home/>}/>
+        <Route path='/login' element ={<Login/>}/>
+      </Routes>
+    </BrowserRouter>
     </>
   )
 }
