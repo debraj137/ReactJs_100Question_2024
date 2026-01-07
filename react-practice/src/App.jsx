@@ -35,6 +35,7 @@ import UseReducerWithAdditionalArgumentExample from './useReducerWithAdditionalA
 import UseRefExample from './useRefHook'
 import UseRefStoreMutableValues from './useRefStoreMutableValues'
 import ManageFormExample from './manageForm'
+import UseFetchCustomHookExample from './customHooks/components/useFetchExample'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -91,7 +92,8 @@ function App() {
     {/* <UseReducerWithAdditionalArgumentExample/> */}
     {/* <UseRefExample/> */}
     {/* <UseRefStoreMutableValues/> */}
-    <ManageFormExample/>
+    {/* <ManageFormExample/> */}
+    <UseFetchCustomHookExample/>
     </>
   )
 }
