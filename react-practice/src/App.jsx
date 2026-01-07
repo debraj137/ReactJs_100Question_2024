@@ -36,6 +36,7 @@ import UseRefExample from './useRefHook'
 import UseRefStoreMutableValues from './useRefStoreMutableValues'
 import ManageFormExample from './manageForm'
 import UseFetchCustomHookExample from './customHooks/components/useFetchExample'
+import WindowResizeCustomHookExample from './customHooks/components/useWindowResizeCustomHookExample'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -93,7 +94,8 @@ function App() {
     {/* <UseRefExample/> */}
     {/* <UseRefStoreMutableValues/> */}
     {/* <ManageFormExample/> */}
-    <UseFetchCustomHookExample/>
+    {/* <UseFetchCustomHookExample/> */}
+    <WindowResizeCustomHookExample/>
     </>
   )
 }
