@@ -34,6 +34,7 @@ import UseReducerWithComplexStateObj from './useReducerWithComplexStateObject'
 import UseReducerWithAdditionalArgumentExample from './useReducerWithAdditionalArgument'
 import UseRefExample from './useRefHook'
 import UseRefStoreMutableValues from './useRefStoreMutableValues'
+import ManageFormExample from './manageForm'
 // import handleButtonExample from './handle-button'
 
 function App() {
@@ -89,7 +90,8 @@ function App() {
     {/* <UseReducerWithComplexStateObj/> */}
     {/* <UseReducerWithAdditionalArgumentExample/> */}
     {/* <UseRefExample/> */}
-    <UseRefStoreMutableValues/>
+    {/* <UseRefStoreMutableValues/> */}
+    <ManageFormExample/>
     </>
   )
 }

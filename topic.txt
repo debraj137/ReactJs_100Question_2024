@@ -143,3 +143,7 @@ useRef can store any mutable values and changes to the ref do not cause re-rende
 Q44> What is forwardRef and when would you use it?
 --------------------------------------------------------------
 forwardRef is a function that allows you to pass refs through components to access DOM elements or child component instances
+
+Q45> How to manage forms in react?
+---------------------------------------------------
+Forms in react can be managed using controlled components where form data is handled by component's state
