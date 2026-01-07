@@ -177,3 +177,13 @@ function Dashboard({ isLoggedIn }) {
 }
 
 export default Dashboard;
+
+Q55> What is Routes component in React Router DOM?
+---------------------------------------------------------
+Routes component is used to define a set of routes, where only the first matching group is rendered.
+      <Routes>
+        <Route path='/home' element={<Home />} />
+        <Route path='/login' element={<Login />} />
+        <Route path="/users" element={<Users />} />
+        <Route path="/users/:id" element={<UserDetails />} />
+      </Routes>
