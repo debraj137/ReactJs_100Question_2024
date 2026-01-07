@@ -158,3 +158,8 @@ c> Cleaner Code- By moving common logics in custom hooks, components become clea
 Q49> What is React Router DOM and why it is used?
 ---------------------------------------------------------------
 React Router DOM is a routing library built on top of React Router. It enables dynamic routing in web applications, allowing you to define routes and navigate between different components without reloading the page.
+
+Q50> How do you create a basic route in React Router DOM?
+--------------------------------------------------------------
+A basic route is created using the Route component, which maps a URL path to a specific element
+<Route path="/home" element = {<Home/>}/>
