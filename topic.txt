@@ -139,3 +139,7 @@ useRef hook is used to access and interact with DOM elements directly and to per
 Q43> How can useRef be used to store mutable values?
 -----------------------------------------------------------------
 useRef can store any mutable values and changes to the ref do not cause re-renders
+
+Q44> What is forwardRef and when would you use it?
+--------------------------------------------------------------
+forwardRef is a function that allows you to pass refs through components to access DOM elements or child component instances
