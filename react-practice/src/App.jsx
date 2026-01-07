@@ -41,6 +41,7 @@ import Home from './routing/components/home'
 import Login from './routing/components/login'
 // import handleButtonExample from './handle-button'
 import {BrowserRouter, Routes, Route} from 'react-router-dom'
+import Navigation from './routing/components/navigation'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -98,12 +99,14 @@ function App() {
     {/* <ManageFormExample/> */}
     {/* <UseFetchCustomHookExample/> */}
     {/* <WindowResizeCustomHookExample/> */}
-    <BrowserRouter>
+    {/* <BrowserRouter> */}
+    <Navigation/>
       <Routes>
         <Route path='/home' element ={<Home/>}/>
         <Route path='/login' element ={<Login/>}/>
       </Routes>
-    </BrowserRouter>
+    {/* </BrowserRouter> */}
+    
     </>
   )
 }
