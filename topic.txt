@@ -163,3 +163,17 @@ Q50> How do you create a basic route in React Router DOM?
 --------------------------------------------------------------
 A basic route is created using the Route component, which maps a URL path to a specific element
 <Route path="/home" element = {<Home/>}/>
+
+Q54> How to perform a redirect in React Router DOM?
+---------------------------------------------------------------
+import { Navigate } from "react-router-dom";
+
+function Dashboard({ isLoggedIn }) {
+  if (!isLoggedIn) {
+    return <Navigate to="/login" replace />;
+  }
+
+  return <h2>Welcome to Dashboard</h2>;
+}
+
+export default Dashboard;
