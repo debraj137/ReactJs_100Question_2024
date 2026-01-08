@@ -224,3 +224,11 @@ Redux is a predictable store container for Javascript apps. Redux act as a centr
 a> Single Source of Truth- The state of the applicaiton is stored in a single object.
 b> State is Read-Only- The only way to change the state is to emit an action, an object describing what happend.
 c> Changes are made with Pure Functions- Reducers are pure functions that take the previous state and an action, and return the next state.
+
+Q66> What are actions in Redux, explain with example?
+----------------------------------------------------------------
+Actions are plain javascript objects that describe what happened in the applicaiton.They must have a type property that indicates the type of action being performed.
+action.js
+----------------
+export const increment = ()=>({type:'INCREMENT'});
+export const decrement = ()=>({type:'DECREMENT'})
