@@ -47,6 +47,7 @@ import UserDetails from './pages/UserDetails'
 import Dashboard from './pages/Dashboard'
 import Profile from './pages/Profile'
 import Settings from './pages/Settings'
+import UseCallbackExample from './useCallback'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -105,13 +106,13 @@ function App() {
       {/* <UseFetchCustomHookExample/> */}
       {/* <WindowResizeCustomHookExample/> */}
       {/* <BrowserRouter> */}
-      <Navigation />
+      {/* <Navigation />
       <Routes>
         <Route path='/home' element={<Home />} />
         <Route path='/login' element={<Login />} />
         <Route path="/users" element={<Users />} />
         <Route path="/users/:id" element={<UserDetails />} />
-      </Routes>
+      </Routes> */}
 
       {/* <Routes>
         <Route path="/dashboard" element={<Dashboard />}>
@@ -120,6 +121,7 @@ function App() {
         </Route>
       </Routes> */}
       {/* </BrowserRouter> */}
+      <UseCallbackExample/>
 
     </>
   )
