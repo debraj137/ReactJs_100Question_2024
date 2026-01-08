@@ -50,6 +50,7 @@ import Settings from './pages/Settings'
 import UseCallbackExample from './useCallback'
 import UseMemoExample from './useMemo'
 import ReactMemoExample from './reactMemo'
+import ReconciliationExample from './reconciliation'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -125,7 +126,8 @@ function App() {
       {/* </BrowserRouter> */}
       {/* <UseCallbackExample/> */}
       {/* <UseMemoExample/> */}
-      <ReactMemoExample/>
+      {/* <ReactMemoExample/> */}
+      <ReconciliationExample/>
 
     </>
   )

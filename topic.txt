@@ -205,3 +205,7 @@ The useMemo hook is used to memoize expensive calculations so that they are not 
 Q61> Explain React.memo with example?
 ---------------------------------------------
 React.memo is a higher order component that memoize the result of a component. It prevents the component from re-rendering unless the props have changed. This is useful for optimizing performance by avoiding unnecessary renders of pure components
+
+Q62> Explain the reconciliation process in react and how it works
+------------------------------------------------------------------------
+Reconciliation is the process that react uses to update the DOM efficiently. It involves comparing the new virtual dom with the previous one and determining the minimum of changes needed to update the actual dom
