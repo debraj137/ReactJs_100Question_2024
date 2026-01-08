@@ -106,19 +106,19 @@ function App() {
       {/* <WindowResizeCustomHookExample/> */}
       {/* <BrowserRouter> */}
       <Navigation />
-      {/* <Routes>
+      <Routes>
         <Route path='/home' element={<Home />} />
         <Route path='/login' element={<Login />} />
         <Route path="/users" element={<Users />} />
         <Route path="/users/:id" element={<UserDetails />} />
-      </Routes> */}
+      </Routes>
 
-      <Routes>
+      {/* <Routes>
         <Route path="/dashboard" element={<Dashboard />}>
           <Route path="profile" element={<Profile />} />
           <Route path="settings" element={<Settings />} />
         </Route>
-      </Routes>
+      </Routes> */}
       {/* </BrowserRouter> */}
 
     </>
