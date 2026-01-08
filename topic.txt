@@ -209,3 +209,7 @@ React.memo is a higher order component that memoize the result of a component. I
 Q62> Explain the reconciliation process in react and how it works
 ------------------------------------------------------------------------
 Reconciliation is the process that react uses to update the DOM efficiently. It involves comparing the new virtual dom with the previous one and determining the minimum of changes needed to update the actual dom
+
+Q63> What are pure components?
+----------------------------------------
+for class based skip for now
