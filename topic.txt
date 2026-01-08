@@ -213,3 +213,7 @@ Reconciliation is the process that react uses to update the DOM efficiently. It 
 Q63> What are pure components?
 ----------------------------------------
 for class based skip for now
+
+Q64> Explain higher order component with example?
+-----------------------------------------------------------
+for class based skip for now
