@@ -188,4 +188,8 @@ Routes component is used to define a set of routes, where only the first matchin
         <Route path="/users/:id" element={<UserDetails />} />
       </Routes>
 
-Q56> How to handle nested routes in React Router DOM?      
+Q56> How to handle nested routes in React Router DOM? 
+
+Q57> How can you handle 404 errors(not found) in react router DOM?
+----------------------------------------------------------------------
+<Route path="*" element={<NotFound/>}>
