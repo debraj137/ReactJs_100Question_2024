@@ -201,3 +201,7 @@ The useCallback hook is used to memoize callback functions. This means that the 
 Q60> Explain useMemo hook with example?
 -------------------------------------------------
 The useMemo hook is used to memoize expensive calculations so that they are not recalculated on every render. It takes a function to compute a value and an array of dependencies, and it only recompute the value when one of the dependencies has changed
+
+Q61> Explain React.memo with example?
+---------------------------------------------
+React.memo is a higher order component that memoize the result of a component. It prevents the component from re-rendering unless the props have changed. This is useful for optimizing performance by avoiding unnecessary renders of pure components
