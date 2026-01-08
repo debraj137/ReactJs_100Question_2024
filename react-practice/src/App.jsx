@@ -48,6 +48,7 @@ import Dashboard from './pages/Dashboard'
 import Profile from './pages/Profile'
 import Settings from './pages/Settings'
 import UseCallbackExample from './useCallback'
+import UseMemoExample from './useMemo'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -121,7 +122,8 @@ function App() {
         </Route>
       </Routes> */}
       {/* </BrowserRouter> */}
-      <UseCallbackExample/>
+      {/* <UseCallbackExample/> */}
+      <UseMemoExample/>
 
     </>
   )

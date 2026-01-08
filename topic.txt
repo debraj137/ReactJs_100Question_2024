@@ -197,3 +197,7 @@ Q57> How can you handle 404 errors(not found) in react router DOM?
 Q59> Explain useCallback hook with example?
 ----------------------------------------------------
 The useCallback hook is used to memoize callback functions. This means that the function provided to useCallback will only be recreated if one of its dependencies has changed. This is particularly is useful when passing callbacks to child components that are optimized with React.memo, as it can prevent unnecessary renders.
+
+Q60> Explain useMemo hook with example?
+-------------------------------------------------
+The useMemo hook is used to memoize expensive calculations so that they are not recalculated on every render. It takes a function to compute a value and an array of dependencies, and it only recompute the value when one of the dependencies has changed
