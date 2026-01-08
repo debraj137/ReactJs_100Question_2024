@@ -217,3 +217,10 @@ for class based skip for now
 Q64> Explain higher order component with example?
 -----------------------------------------------------------
 for class based skip for now
+
+Q65> What is redux, explain core principles.
+----------------------------------------------------
+Redux is a predictable store container for Javascript apps. Redux act as a centralized store for state management in your applicaiton.
+a> Single Source of Truth- The state of the applicaiton is stored in a single object.
+b> State is Read-Only- The only way to change the state is to emit an action, an object describing what happend.
+c> Changes are made with Pure Functions- Reducers are pure functions that take the previous state and an action, and return the next state.
