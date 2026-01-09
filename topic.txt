@@ -232,3 +232,15 @@ action.js
 ----------------
 export const increment = ()=>({type:'INCREMENT'});
 export const decrement = ()=>({type:'DECREMENT'})
+
+Q67> Explain reducer in Redux with an example?
+-------------------------------------------------------
+Reducer are pure functions that take the current state and an action, and return an new state based on the action type.
+const initialState = {count: 0};
+const counterReducer = (state=initalState, action)=>{
+    switch(action.type){
+        case 'INCREMENT' return {count:state.count+1};
+        case 'DECREMENT' return {count:state.count-1};
+        default return state;
+    }
+}
