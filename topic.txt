@@ -303,3 +303,8 @@ code skip
 Q78> What are render props in react? Give an example
 --------------------------------------------------------
 Render props are a technique for sharing code between react components using a prop whose value is a function. This function return a react element and is used by the component to render part of its output
+
+Q79> What are portals in react?
+------------------------------------
+Portals provide a way to render children into a DOM node that exist outside the DOM hierarchy of the parent component. This is useful for things like modals, tooltips and overlays
+code skip
