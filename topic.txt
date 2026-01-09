@@ -263,3 +263,15 @@ code skip
 Q71> What is Redux Toolkit?
 ----------------------------------
 Redux Toolkit is an official toolset for efficient Redux development. It simplifies store setup, reduces boilerplate, and include useful tool like createSlice and createAsyncThunk
+
+Q72> How do you configure store in redux tookit?
+--------------------------------------------------------
+import {configureStore} from '@reduxjs/toolkit'
+
+const store = configureStore({
+    reducer:{
+        //pass all reducers
+    },
+});
+
+export default store
