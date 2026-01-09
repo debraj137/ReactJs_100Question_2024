@@ -244,3 +244,8 @@ const counterReducer = (state=initalState, action)=>{
         default return state;
     }
 }
+
+Q68> What is the role of Redux store?
+----------------------------------------------
+The store hold the whole state tree of the applicaiton. It allows access to the state via getState(), dispatching action via dispatch(action), and registering listeners via subscribe(listener)
+code skip
