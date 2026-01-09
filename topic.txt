@@ -294,3 +294,8 @@ Q76> How do you optimize performance in react applicaiton?
 a> Using useMemo and useCallback to memoize expensive calculations and functions
 b> Implement shouldComponentUpdate or using React.memo for pure components
 c> Code spliting and lazy loading.
+
+Q77> What is code spliting in react?
+--------------------------------------------
+Code spliting is a features supported by react that allow you to split your code into various bundles which can then be loaded on demand.
+code skip
