@@ -308,3 +308,15 @@ Q79> What are portals in react?
 ------------------------------------
 Portals provide a way to render children into a DOM node that exist outside the DOM hierarchy of the parent component. This is useful for things like modals, tooltips and overlays
 code skip
+
+Q80> How do you implement lazy loading in react?
+-------------------------------------------------------
+Lazy loading in react is implement using the React.lazy and Suspense components. This allow you to load components on demand, improving initial load times.
+import React, {lazy, Suspense} from 'react';
+const LazyComponent = lazy(()=>import('./LazyComponent));
+const App=()=>{
+    <Suspense fallback={<div>Loading...</div>}>
+    <LazyComponent/>
+    </Suspense>
+}
+export default App;
