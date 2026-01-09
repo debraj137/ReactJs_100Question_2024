@@ -53,6 +53,7 @@ import ReactMemoExample from './reactMemo'
 import ReconciliationExample from './reconciliation'
 import ControlledComponentExample from './controlledComponent'
 import UncontrolledComponentExample from './uncontrolledComponent'
+import RenderPropsExample from './renderProps'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -131,7 +132,8 @@ function App() {
       {/* <ReactMemoExample/> */}
       {/* <ReconciliationExample/> */}
       {/* <ControlledComponentExample/> */}
-      <UncontrolledComponentExample/>
+      {/* <UncontrolledComponentExample/> */}
+      <RenderPropsExample/>
 
     </>
   )

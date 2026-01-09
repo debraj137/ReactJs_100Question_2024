@@ -299,3 +299,7 @@ Q77> What is code spliting in react?
 --------------------------------------------
 Code spliting is a features supported by react that allow you to split your code into various bundles which can then be loaded on demand.
 code skip
+
+Q78> What are render props in react? Give an example
+--------------------------------------------------------
+Render props are a technique for sharing code between react components using a prop whose value is a function. This function return a react element and is used by the component to render part of its output
