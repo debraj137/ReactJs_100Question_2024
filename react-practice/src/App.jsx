@@ -51,6 +51,7 @@ import UseCallbackExample from './useCallback'
 import UseMemoExample from './useMemo'
 import ReactMemoExample from './reactMemo'
 import ReconciliationExample from './reconciliation'
+import ControlledComponentExample from './controlledComponent'
 function App() {
   const [count, setCount] = useState(0);
 
@@ -127,7 +128,8 @@ function App() {
       {/* <UseCallbackExample/> */}
       {/* <UseMemoExample/> */}
       {/* <ReactMemoExample/> */}
-      <ReconciliationExample/>
+      {/* <ReconciliationExample/> */}
+      <ControlledComponentExample/>
 
     </>
   )
