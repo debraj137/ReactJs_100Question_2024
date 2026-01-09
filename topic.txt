@@ -254,3 +254,8 @@ Q69> How do you connect React components to Redux store using connect?
 ---------------------------------------------------------------------------
 The connect function connects a React component to the Redux store. It maps state and dispatch to the component's props
 code skip
+
+Q70> How do you use the useSelector and useDispatch hooks in functional react component?
+-----------------------------------------------------------------------------------------------
+useSelector is used to access the redux state and useDispatch is used to dispatch actions in functional components
+code skip
