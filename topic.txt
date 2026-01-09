@@ -275,3 +275,8 @@ const store = configureStore({
 });
 
 export default store
+
+Q73> Explain createSlice in Redux Toolkit with an example.
+--------------------------------------------------------------------
+createSlice is a function that generates action creators and action types, and creates a reducer based on an object of "slice" reducers.
+code skip
