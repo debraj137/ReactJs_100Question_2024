@@ -284,3 +284,7 @@ code skip
 Q74> What are controlled component in react?
 --------------------------------------------------
 Controlled component are react component where the form data is controlled by react state. The input value is always driven by react state
+
+Q75> What are uncontrolled component in react?
+--------------------------------------------------
+Uncontrolled component are react component where the form data is handled by dom itself. The input value is not driven by react state
